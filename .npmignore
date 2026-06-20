@@ -1,0 +1,8 @@
+node_modules/
+src/**/*.test.ts
+.git/
+.github/
+.vscode/
+*.log
+tsconfig.json
+*.tsbuildinfo
